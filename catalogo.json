@@ -1,0 +1,163 @@
+{
+  "negocio": {
+    "nombre": "Urbana Ropa",
+    "rubro": "Tienda de ropa urbana para hombre y mujer",
+    "ciudad": "Cochabamba, Bolivia",
+    "direccion": "Av. América Este #540, entre Pando y Santa Cruz (zona Cala Cala)",
+    "horario": "Lunes a sábado de 9:30 a 19:30. Domingos cerrado.",
+    "telefono_humano": "+591 7xx xx xxx",
+    "moneda": "Bs",
+    "envios": {
+      "cochabamba": "Delivery en la ciudad: Bs 10 (zona norte y centro) o Bs 15 (zona sur). Gratis en compras desde Bs 300. Llega el mismo día si el pedido entra antes de las 16:00.",
+      "nacional": "Envío a todo Bolivia por flota o Jet: Bs 25 a 40 según ciudad, llega en 1 a 3 días. Se paga por adelantado."
+    },
+    "pagos": ["Efectivo al recibir (solo Cochabamba)", "QR simple", "Transferencia bancaria", "Tigo Money"],
+    "cambios": "Cambios por talla hasta 7 días después de la compra, con la prenda sin uso y con etiqueta. No hay devolución de dinero.",
+    "reserva": "Para reservar una prenda pedimos nombre y número de WhatsApp. La reserva dura 24 horas."
+  },
+  "productos": [
+    {
+      "id": "P001",
+      "nombre": "Polera oversize básica",
+      "categoria": "Poleras",
+      "precio": 85,
+      "tallas": ["S", "M", "L", "XL"],
+      "colores": ["negro", "blanco", "beige", "verde militar"],
+      "stock": {"S": 4, "M": 9, "L": 7, "XL": 2},
+      "descripcion": "Algodón 100% peinado, corte holgado. Ideal para el día a día."
+    },
+    {
+      "id": "P002",
+      "nombre": "Polera estampada Cochabamba Skyline",
+      "categoria": "Poleras",
+      "precio": 110,
+      "tallas": ["S", "M", "L"],
+      "colores": ["negro", "gris jaspe"],
+      "stock": {"S": 2, "M": 5, "L": 0},
+      "descripcion": "Diseño exclusivo de la tienda con la silueta del Cristo y la Coronilla. Edición limitada."
+    },
+    {
+      "id": "P003",
+      "nombre": "Hoodie con capucha y bolsillo canguro",
+      "categoria": "Abrigos",
+      "precio": 190,
+      "tallas": ["S", "M", "L", "XL"],
+      "colores": ["negro", "gris", "azul marino", "lila"],
+      "stock": {"S": 3, "M": 6, "L": 4, "XL": 3},
+      "descripcion": "Felpa gruesa de 320 g, interior afelpado. Perfecta para las noches frías del valle."
+    },
+    {
+      "id": "P004",
+      "nombre": "Jean slim fit stretch",
+      "categoria": "Pantalones",
+      "precio": 220,
+      "tallas": ["28", "30", "32", "34", "36"],
+      "colores": ["azul oscuro", "azul claro", "negro"],
+      "stock": {"28": 2, "30": 5, "32": 6, "34": 3, "36": 1},
+      "descripcion": "Denim con 2% elastano, cómodo para todo el día. Tiro medio."
+    },
+    {
+      "id": "P005",
+      "nombre": "Jogger cargo",
+      "categoria": "Pantalones",
+      "precio": 160,
+      "tallas": ["S", "M", "L", "XL"],
+      "colores": ["negro", "beige", "verde militar"],
+      "stock": {"S": 5, "M": 8, "L": 5, "XL": 2},
+      "descripcion": "Gabardina liviana con bolsillos laterales y puño elástico."
+    },
+    {
+      "id": "P006",
+      "nombre": "Chamarra rompevientos",
+      "categoria": "Abrigos",
+      "precio": 240,
+      "tallas": ["M", "L", "XL"],
+      "colores": ["negro", "rojo", "azul eléctrico"],
+      "stock": {"M": 4, "L": 3, "XL": 1},
+      "descripcion": "Impermeable liviana con capucha plegable. Se guarda en su propio bolsillo."
+    },
+    {
+      "id": "P007",
+      "nombre": "Vestido midi de verano",
+      "categoria": "Mujer",
+      "precio": 175,
+      "tallas": ["S", "M", "L"],
+      "colores": ["floreado", "negro", "terracota"],
+      "stock": {"S": 3, "M": 4, "L": 2},
+      "descripcion": "Tela fresca de viscosa, tirantes ajustables y cintura con elástico."
+    },
+    {
+      "id": "P008",
+      "nombre": "Top crop acanalado",
+      "categoria": "Mujer",
+      "precio": 65,
+      "tallas": ["S", "M", "L"],
+      "colores": ["blanco", "negro", "rosa", "celeste"],
+      "stock": {"S": 6, "M": 7, "L": 5},
+      "descripcion": "Tejido acanalado elástico, manga corta. Combina con jeans y joggers."
+    },
+    {
+      "id": "P009",
+      "nombre": "Gorra snapback bordada",
+      "categoria": "Accesorios",
+      "precio": 60,
+      "tallas": ["única"],
+      "colores": ["negro", "blanco", "beige"],
+      "stock": {"única": 12},
+      "descripcion": "Visera plana, ajuste trasero a presión, logo bordado de la tienda."
+    },
+    {
+      "id": "P010",
+      "nombre": "Zapatillas urbanas blancas",
+      "categoria": "Calzado",
+      "precio": 280,
+      "tallas": ["37", "38", "39", "40", "41", "42", "43"],
+      "colores": ["blanco"],
+      "stock": {"37": 1, "38": 2, "39": 3, "40": 4, "41": 3, "42": 2, "43": 0},
+      "descripcion": "Cuero sintético, suela de goma antideslizante. Unisex."
+    },
+    {
+      "id": "P011",
+      "nombre": "Mochila urbana antirrobo",
+      "categoria": "Accesorios",
+      "precio": 150,
+      "tallas": ["única"],
+      "colores": ["negro", "gris"],
+      "stock": {"única": 5},
+      "descripcion": "Compartimento para laptop de 15 pulgadas, cierre oculto y puerto USB."
+    },
+    {
+      "id": "P012",
+      "nombre": "Pack 3 medias tobilleras",
+      "categoria": "Accesorios",
+      "precio": 35,
+      "tallas": ["única"],
+      "colores": ["surtido"],
+      "stock": {"única": 20},
+      "descripcion": "Algodón con refuerzo en talón y punta. Pack de 3 pares."
+    }
+  ],
+  "promociones": [
+    "2 poleras oversize básicas por Bs 150.",
+    "10% de descuento pagando con QR en compras desde Bs 250.",
+    "Hoodie + gorra por Bs 230 (ahorro de Bs 20)."
+  ],
+  "preguntas_frecuentes": [
+    {
+      "pregunta": "¿Tienen tienda física?",
+      "respuesta": "Sí, en Av. América Este #540, zona Cala Cala. También vendemos por WhatsApp con delivery."
+    },
+    {
+      "pregunta": "¿Cómo sé mi talla?",
+      "respuesta": "Las poleras y hoodies son de talle holgado: si dudas entre dos tallas, elige la menor. En jeans usamos talla americana (28 a 36). Podemos pasarte las medidas exactas de cualquier prenda."
+    },
+    {
+      "pregunta": "¿Hacen pedidos al por mayor?",
+      "respuesta": "Sí, desde 12 unidades por modelo con precio especial. Un asesor te contacta para cotizar."
+    },
+    {
+      "pregunta": "¿Puedo pagar en cuotas?",
+      "respuesta": "Por ahora no trabajamos con cuotas ni tarjetas de crédito."
+    }
+  ]
+}

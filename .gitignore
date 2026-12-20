@@ -1,0 +1,10 @@
+# Datos que genera el bot al correr (prospectos y derivaciones reales)
+leads.csv
+derivaciones.csv
+
+# Credenciales
+.env
+
+# Python
+__pycache__/
+*.pyc
