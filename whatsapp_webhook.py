@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Juan Luis Barrancos (GitHub: ChanLixs-Eng). Todos los derechos reservados.
+# Muestra de portafolio. Prohibido copiar, modificar o reutilizar sin autorización escrita del autor.
+# Ver el archivo LICENSE.
 """
 Adaptador para WhatsApp Cloud API (Meta). Usa el mismo cerebro que bot.py.
 

@@ -88,3 +88,13 @@ El webhook contesta 200 a Meta de inmediato y procesa el mensaje después, como 
 - Las acciones del bot (registrar prospecto, derivar) son herramientas con esquema estricto: Claude decide cuándo llamarlas y el código las ejecuta, con un tope de vueltas por mensaje.
 - El historial de cada conversación se mantiene en memoria por sesión (en producción: base de datos o Redis).
 - Se activa la opción de respaldo automático del lado del servidor (`fallbacks`): si el modelo principal declina una consulta, la API la reintenta con un modelo alternativo en la misma llamada.
+
+## Autor y licencia
+
+Desarrollado por **Juan Luis Barrancos** ([GitHub](https://github.com/ChanLixs-Eng) · [LinkedIn](https://www.linkedin.com/in/juan-luis-barrancos-878686290)).
+
+© 2026 Juan Luis Barrancos. Todos los derechos reservados.
+
+Este repositorio es una muestra de portafolio. Puedes ver el código y ejecutarlo para evaluarlo, pero no está permitido copiarlo, modificarlo, redistribuirlo ni usarlo en otros proyectos sin autorización escrita del autor. El detalle está en el archivo [LICENSE](LICENSE).
+
+¿Necesitas un bot como este para tu negocio? Escríbeme por LinkedIn.
